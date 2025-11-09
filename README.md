@@ -73,7 +73,7 @@
 1. **Клонируйте репозиторий** (если применимо):
    ```bash
    git clone <repository-url>
-   cd test_task
+   cd TestTask
    ```
 
 2. **Создайте файл .env**:
